@@ -4,4 +4,5 @@ Welcome to the home-assistant-lorawan wiki!
 
 ## Automations
 
-- [Automatically send room temperature to Vicki](7.-Blueprint-Raumtemperatur)
+- [Automatically send room temperature to Vicki](7.-Blueprint-Room-temperature)
+- [Schedule weekly Vicki motor calibration](8.-Blueprint-Motor-calibration)
