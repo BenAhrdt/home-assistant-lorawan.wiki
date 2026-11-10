@@ -4,7 +4,4 @@ Welcome to the home-assistant-lorawan wiki!
 
 ## Automations
 
-- [Automatically send room temperature to Vicki](07.-Blueprint-Room-temperature)
-- [Schedule weekly Vicki motor calibration](08.-Blueprint-Motor-calibration)
-- [Delayed Next Send Push](09.-Blueprint-Next-Send-Push)
-- [Automatic LoRaWAN interval control](10.-Blueprint-Automatic-interval)
+- [Blueprints](07.-Blueprints)
