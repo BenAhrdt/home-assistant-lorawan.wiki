@@ -5,3 +5,7 @@ Welcome to the home-assistant-lorawan wiki!
 ## Automations
 
 - [Blueprints](07.-Blueprints)
+
+## Updates
+
+- [Performance, Stabilität und Update 0.1.64](08.-Performance-and-stability)
